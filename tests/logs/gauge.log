@@ -1,0 +1,665 @@
+20-08-2025 17:59:06.498 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 17:59:06.498 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 17:59:06.498 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 17:59:06.498 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=python&o=linux&a=amd64
+20-08-2025 17:59:06.945 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 17:59:06.945 [Gauge] [INFO] Installing required plugins.
+20-08-2025 17:59:06.945 [Gauge] [DEBUG] Installing plugin 'html-report'
+20-08-2025 17:59:06.945 [Gauge] [DEBUG] Gathering metadata for html-report
+20-08-2025 17:59:06.945 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=python&o=linux&a=amd64
+20-08-2025 17:59:07.021 [Gauge] [DEBUG] Downloading https://github.com/getgauge/html-report/releases/download/v4.3.3/html-report-4.3.3-linux.x86_64.zip
+20-08-2025 17:59:07.573 [Gauge] [DEBUG] Checking updates...
+20-08-2025 17:59:07.574 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=python&o=linux&a=amd64
+20-08-2025 17:59:11.431 [Gauge] [DEBUG] Installing plugin html-report 4.3.3
+20-08-2025 17:59:11.450 [Gauge] [INFO] Successfully installed plugin 'html-report' version 4.3.3
+20-08-2025 17:59:11.450 [Gauge] [DEBUG] Installing plugin 'screenshot'
+20-08-2025 17:59:11.450 [Gauge] [DEBUG] Gathering metadata for screenshot
+20-08-2025 17:59:11.450 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python&o=linux&a=amd64
+20-08-2025 17:59:11.520 [Gauge] [DEBUG] Downloading https://github.com/getgauge/gauge_screenshot/releases/download/v0.3.2/screenshot-0.3.2-linux.x86_64.zip
+20-08-2025 17:59:12.822 [Gauge] [DEBUG] Installing plugin screenshot 0.3.2
+20-08-2025 17:59:12.824 [Gauge] [INFO] Successfully installed plugin 'screenshot' version 0.3.2
+20-08-2025 17:59:12.824 [Gauge] [DEBUG] Parsing started.
+20-08-2025 17:59:12.824 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 17:59:12.824 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 17:59:12.824 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 17:59:12.824 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 17:59:12.824 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 17:59:13.010 [python] [ERROR] error: externally-managed-environment
+20-08-2025 17:59:13.010 [python] [ERROR] × This environment is externally managed
+20-08-2025 17:59:13.010 [python] [ERROR] ╰─> To install Python packages system-wide, try apt install
+20-08-2025 17:59:13.010 [python] [ERROR] python3-xyz, where xyz is the package you are trying to
+20-08-2025 17:59:13.010 [python] [ERROR] install.
+20-08-2025 17:59:13.010 [python] [ERROR] If you wish to install a non-Debian-packaged Python package,
+20-08-2025 17:59:13.010 [python] [ERROR] create a virtual environment using python3 -m venv path/to/venv.
+20-08-2025 17:59:13.010 [python] [ERROR] Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+20-08-2025 17:59:13.010 [python] [ERROR] sure you have python3-full installed.
+20-08-2025 17:59:13.010 [python] [ERROR] If you wish to install a non-Debian packaged Python application,
+20-08-2025 17:59:13.010 [python] [ERROR] it may be easiest to use pipx install xyz, which will manage a
+20-08-2025 17:59:13.010 [python] [ERROR] virtual environment for you. Make sure you have pipx installed.
+20-08-2025 17:59:13.010 [python] [ERROR] See /usr/share/doc/python3.12/README.venv for more information.
+20-08-2025 17:59:13.010 [python] [ERROR] note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+20-08-2025 17:59:13.010 [python] [ERROR] hint: See PEP 668 for the detailed specification.
+20-08-2025 17:59:13.053 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 17:59:13.053 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 397, in from_name
+20-08-2025 17:59:13.063 [python] [ERROR] return next(cls.discover(name=name))
+20-08-2025 17:59:13.063 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:13.063 [python] [ERROR] StopIteration
+20-08-2025 17:59:13.063 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 17:59:13.063 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 17:59:13.063 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 36, in assert_versions
+20-08-2025 17:59:13.063 [python] [ERROR] getgauge_version = version('getgauge')
+20-08-2025 17:59:13.063 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:13.063 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 889, in version
+20-08-2025 17:59:13.063 [python] [ERROR] return distribution(distribution_name).version
+20-08-2025 17:59:13.063 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:13.063 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 862, in distribution
+20-08-2025 17:59:13.063 [python] [ERROR] return Distribution.from_name(distribution_name)
+20-08-2025 17:59:13.063 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:13.063 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 399, in from_name
+20-08-2025 17:59:13.063 [python] [ERROR] raise PackageNotFoundError(name)
+20-08-2025 17:59:13.063 [python] [ERROR] importlib.metadata.PackageNotFoundError: No package metadata was found for getgauge
+20-08-2025 17:59:13.063 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 17:59:13.063 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 17:59:13.063 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 44, in <module>
+20-08-2025 17:59:13.063 [python] [ERROR] assert_versions()
+20-08-2025 17:59:13.063 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 40, in assert_versions
+20-08-2025 17:59:13.063 [python] [ERROR] install_getgauge("getgauge=="+expected_gauge_version)
+20-08-2025 17:59:13.063 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 22, in install_getgauge
+20-08-2025 17:59:13.063 [python] [ERROR] check_output([" ".join(install_cmd)], shell=True)
+20-08-2025 17:59:13.063 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+20-08-2025 17:59:13.063 [python] [ERROR] return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+20-08-2025 17:59:13.063 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:13.063 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 571, in run
+20-08-2025 17:59:13.063 [python] [ERROR] raise CalledProcessError(retcode, process.args,
+20-08-2025 17:59:13.063 [python] [ERROR] subprocess.CalledProcessError: Command '['/usr/bin/python -m pip install getgauge==0.4.11 --user']' returned non-zero exit status 1.
+20-08-2025 17:59:13.071 [Gauge] [ERROR] Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 17:59:13.071 [Gauge] [CRITICAL] Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 17:59:23.415 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 17:59:23.415 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 17:59:23.415 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 17:59:23.416 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 17:59:23.821 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 17:59:23.821 [Gauge] [DEBUG] Parsing started.
+20-08-2025 17:59:23.821 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 17:59:23.822 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 17:59:23.822 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 17:59:23.822 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 17:59:23.822 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 17:59:23.828 [python] [ERROR] ./start.sh: line 7: ../venv/bin/python: No such file or directory
+20-08-2025 17:59:23.829 [Gauge] [ERROR] Error occurred while waiting for runner process to finish.
+Error : exit status 127
+20-08-2025 17:59:23.829 [Gauge] [CRITICAL] Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 127
+20-08-2025 17:59:33.641 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 17:59:33.642 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 17:59:33.642 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 17:59:33.642 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 17:59:33.907 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 17:59:33.907 [Gauge] [DEBUG] Parsing started.
+20-08-2025 17:59:33.907 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 17:59:33.908 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 17:59:33.908 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 17:59:33.908 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 17:59:33.908 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 17:59:34.246 [python] [ERROR] WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7af55c94d280>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 17:59:34.555 [Gauge] [DEBUG] Checking updates...
+20-08-2025 17:59:34.555 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 17:59:34.598 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 17:59:34.644 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 17:59:34.878 [python] [ERROR] WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7af55c94df40>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 17:59:36.012 [python] [ERROR] WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7af55c94e240>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 17:59:38.146 [python] [ERROR] WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7af55c94e300>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 17:59:42.279 [python] [ERROR] WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7af55c94e660>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 17:59:42.420 [python] [ERROR] ERROR: Could not find a version that satisfies the requirement getgauge==0.4.11 (from versions: none)
+20-08-2025 17:59:42.420 [python] [ERROR] ERROR: No matching distribution found for getgauge==0.4.11
+20-08-2025 17:59:42.447 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 17:59:42.448 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 397, in from_name
+20-08-2025 17:59:42.448 [python] [ERROR] return next(cls.discover(name=name))
+20-08-2025 17:59:42.448 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:42.448 [python] [ERROR] StopIteration
+20-08-2025 17:59:42.448 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 17:59:42.448 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 17:59:42.448 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 36, in assert_versions
+20-08-2025 17:59:42.448 [python] [ERROR] getgauge_version = version('getgauge')
+20-08-2025 17:59:42.448 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:42.448 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 889, in version
+20-08-2025 17:59:42.448 [python] [ERROR] return distribution(distribution_name).version
+20-08-2025 17:59:42.448 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:42.448 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 862, in distribution
+20-08-2025 17:59:42.448 [python] [ERROR] return Distribution.from_name(distribution_name)
+20-08-2025 17:59:42.448 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:42.448 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 399, in from_name
+20-08-2025 17:59:42.448 [python] [ERROR] raise PackageNotFoundError(name)
+20-08-2025 17:59:42.448 [python] [ERROR] importlib.metadata.PackageNotFoundError: No package metadata was found for getgauge
+20-08-2025 17:59:42.448 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 17:59:42.448 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 17:59:42.448 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 44, in <module>
+20-08-2025 17:59:42.448 [python] [ERROR] assert_versions()
+20-08-2025 17:59:42.448 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 40, in assert_versions
+20-08-2025 17:59:42.448 [python] [ERROR] install_getgauge("getgauge=="+expected_gauge_version)
+20-08-2025 17:59:42.448 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 22, in install_getgauge
+20-08-2025 17:59:42.448 [python] [ERROR] check_output([" ".join(install_cmd)], shell=True)
+20-08-2025 17:59:42.448 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+20-08-2025 17:59:42.448 [python] [ERROR] return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+20-08-2025 17:59:42.448 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 17:59:42.448 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 571, in run
+20-08-2025 17:59:42.448 [python] [ERROR] raise CalledProcessError(retcode, process.args,
+20-08-2025 17:59:42.448 [python] [ERROR] subprocess.CalledProcessError: Command '['/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/bin/python -m pip install getgauge==0.4.11']' returned non-zero exit status 1.
+20-08-2025 17:59:42.455 [Gauge] [ERROR] Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 17:59:42.455 [Gauge] [CRITICAL] Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:00:32.761 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 18:00:32.761 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 18:00:32.761 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 18:00:32.761 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:33.048 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 18:00:33.048 [Gauge] [DEBUG] Parsing started.
+20-08-2025 18:00:33.048 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 18:00:33.048 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 18:00:33.048 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 18:00:33.049 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 18:00:33.049 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 18:00:33.402 [python] [ERROR] WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x76f42a44ba40>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:00:33.634 [Gauge] [DEBUG] Checking updates...
+20-08-2025 18:00:33.634 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:33.683 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:33.733 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:34.033 [python] [ERROR] WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x76f42a216ea0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:00:35.175 [python] [ERROR] WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x76f42a22dd00>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:00:37.307 [python] [ERROR] WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x76f42a22e000>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:00:41.438 [python] [ERROR] WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x76f42a22e1b0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:00:41.578 [python] [ERROR] ERROR: Could not find a version that satisfies the requirement getgauge==0.4.11 (from versions: none)
+20-08-2025 18:00:41.578 [python] [ERROR] ERROR: No matching distribution found for getgauge==0.4.11
+20-08-2025 18:00:41.610 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:00:41.611 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 397, in from_name
+20-08-2025 18:00:41.611 [python] [ERROR] return next(cls.discover(name=name))
+20-08-2025 18:00:41.611 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:00:41.611 [python] [ERROR] StopIteration
+20-08-2025 18:00:41.611 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 18:00:41.611 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:00:41.611 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 36, in assert_versions
+20-08-2025 18:00:41.611 [python] [ERROR] getgauge_version = version('getgauge')
+20-08-2025 18:00:41.611 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:00:41.611 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 889, in version
+20-08-2025 18:00:41.611 [python] [ERROR] return distribution(distribution_name).version
+20-08-2025 18:00:41.611 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:00:41.611 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 862, in distribution
+20-08-2025 18:00:41.611 [python] [ERROR] return Distribution.from_name(distribution_name)
+20-08-2025 18:00:41.611 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:00:41.611 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 399, in from_name
+20-08-2025 18:00:41.611 [python] [ERROR] raise PackageNotFoundError(name)
+20-08-2025 18:00:41.611 [python] [ERROR] importlib.metadata.PackageNotFoundError: No package metadata was found for getgauge
+20-08-2025 18:00:41.611 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 18:00:41.611 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:00:41.611 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 44, in <module>
+20-08-2025 18:00:41.611 [python] [ERROR] assert_versions()
+20-08-2025 18:00:41.611 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 40, in assert_versions
+20-08-2025 18:00:41.611 [python] [ERROR] install_getgauge("getgauge=="+expected_gauge_version)
+20-08-2025 18:00:41.611 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 22, in install_getgauge
+20-08-2025 18:00:41.611 [python] [ERROR] check_output([" ".join(install_cmd)], shell=True)
+20-08-2025 18:00:41.611 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+20-08-2025 18:00:41.611 [python] [ERROR] return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+20-08-2025 18:00:41.611 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:00:41.611 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 571, in run
+20-08-2025 18:00:41.611 [python] [ERROR] raise CalledProcessError(retcode, process.args,
+20-08-2025 18:00:41.611 [python] [ERROR] subprocess.CalledProcessError: Command '['/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/bin/python -m pip install getgauge==0.4.11']' returned non-zero exit status 1.
+20-08-2025 18:00:41.617 [Gauge] [ERROR] Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:00:41.617 [Gauge] [CRITICAL] Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:00:56.481 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 18:00:56.482 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 18:00:56.482 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 18:00:56.482 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:56.796 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 18:00:56.796 [Gauge] [DEBUG] Parsing started.
+20-08-2025 18:00:56.796 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 18:00:56.796 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 18:00:56.796 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 18:00:56.796 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 18:00:56.796 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 18:00:57.148 [python] [ERROR] WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c32e8a5f290>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:00:57.612 [Gauge] [DEBUG] Checking updates...
+20-08-2025 18:00:57.612 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:57.661 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:57.710 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:00:57.787 [python] [ERROR] WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c32e894d670>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:00:58.919 [python] [ERROR] WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c32e894deb0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:01.054 [python] [ERROR] WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c32e894e330>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:05.189 [python] [ERROR] WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c32e894e540>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:05.325 [python] [ERROR] ERROR: Could not find a version that satisfies the requirement getgauge==0.4.11 (from versions: none)
+20-08-2025 18:01:05.325 [python] [ERROR] ERROR: No matching distribution found for getgauge==0.4.11
+20-08-2025 18:01:05.357 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:01:05.357 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 397, in from_name
+20-08-2025 18:01:05.357 [python] [ERROR] return next(cls.discover(name=name))
+20-08-2025 18:01:05.357 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:05.357 [python] [ERROR] StopIteration
+20-08-2025 18:01:05.357 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 18:01:05.357 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:01:05.357 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 36, in assert_versions
+20-08-2025 18:01:05.357 [python] [ERROR] getgauge_version = version('getgauge')
+20-08-2025 18:01:05.357 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:05.357 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 889, in version
+20-08-2025 18:01:05.357 [python] [ERROR] return distribution(distribution_name).version
+20-08-2025 18:01:05.357 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:05.357 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 862, in distribution
+20-08-2025 18:01:05.357 [python] [ERROR] return Distribution.from_name(distribution_name)
+20-08-2025 18:01:05.357 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:05.357 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 399, in from_name
+20-08-2025 18:01:05.357 [python] [ERROR] raise PackageNotFoundError(name)
+20-08-2025 18:01:05.357 [python] [ERROR] importlib.metadata.PackageNotFoundError: No package metadata was found for getgauge
+20-08-2025 18:01:05.357 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 18:01:05.357 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:01:05.357 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 44, in <module>
+20-08-2025 18:01:05.357 [python] [ERROR] assert_versions()
+20-08-2025 18:01:05.357 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 40, in assert_versions
+20-08-2025 18:01:05.357 [python] [ERROR] install_getgauge("getgauge=="+expected_gauge_version)
+20-08-2025 18:01:05.357 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 22, in install_getgauge
+20-08-2025 18:01:05.357 [python] [ERROR] check_output([" ".join(install_cmd)], shell=True)
+20-08-2025 18:01:05.357 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+20-08-2025 18:01:05.358 [python] [ERROR] return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+20-08-2025 18:01:05.358 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:05.358 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 571, in run
+20-08-2025 18:01:05.358 [python] [ERROR] raise CalledProcessError(retcode, process.args,
+20-08-2025 18:01:05.358 [python] [ERROR] subprocess.CalledProcessError: Command '['/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/bin/python -m pip install getgauge==0.4.11']' returned non-zero exit status 1.
+20-08-2025 18:01:05.364 [Gauge] [ERROR] Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:01:05.364 [Gauge] [CRITICAL] Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:01:30.582 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 18:01:30.582 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 18:01:30.582 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 18:01:30.583 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:01:30.838 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 18:01:30.838 [Gauge] [DEBUG] Parsing started.
+20-08-2025 18:01:30.838 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 18:01:30.838 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 18:01:30.838 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 18:01:30.838 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 18:01:30.838 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 18:01:31.182 [python] [ERROR] WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c5b7cd50c50>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:31.469 [Gauge] [DEBUG] Checking updates...
+20-08-2025 18:01:31.469 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:01:31.516 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:01:31.567 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:01:31.816 [python] [ERROR] WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c5b7e17c260>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:32.954 [python] [ERROR] WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c5b7cd51fa0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:35.087 [python] [ERROR] WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c5b7cd52180>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:39.215 [python] [ERROR] WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7c5b7cd52390>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/getgauge/
+20-08-2025 18:01:39.353 [python] [ERROR] ERROR: Could not find a version that satisfies the requirement getgauge==0.4.11 (from versions: none)
+20-08-2025 18:01:39.353 [python] [ERROR] ERROR: No matching distribution found for getgauge==0.4.11
+20-08-2025 18:01:39.387 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:01:39.387 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 397, in from_name
+20-08-2025 18:01:39.387 [python] [ERROR] return next(cls.discover(name=name))
+20-08-2025 18:01:39.387 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:39.387 [python] [ERROR] StopIteration
+20-08-2025 18:01:39.387 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 18:01:39.387 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:01:39.387 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 36, in assert_versions
+20-08-2025 18:01:39.387 [python] [ERROR] getgauge_version = version('getgauge')
+20-08-2025 18:01:39.387 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:39.387 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 889, in version
+20-08-2025 18:01:39.387 [python] [ERROR] return distribution(distribution_name).version
+20-08-2025 18:01:39.388 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:39.388 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 862, in distribution
+20-08-2025 18:01:39.388 [python] [ERROR] return Distribution.from_name(distribution_name)
+20-08-2025 18:01:39.388 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:39.388 [python] [ERROR] File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 399, in from_name
+20-08-2025 18:01:39.388 [python] [ERROR] raise PackageNotFoundError(name)
+20-08-2025 18:01:39.388 [python] [ERROR] importlib.metadata.PackageNotFoundError: No package metadata was found for getgauge
+20-08-2025 18:01:39.388 [python] [ERROR] During handling of the above exception, another exception occurred:
+20-08-2025 18:01:39.388 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:01:39.388 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 44, in <module>
+20-08-2025 18:01:39.388 [python] [ERROR] assert_versions()
+20-08-2025 18:01:39.388 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 40, in assert_versions
+20-08-2025 18:01:39.388 [python] [ERROR] install_getgauge("getgauge=="+expected_gauge_version)
+20-08-2025 18:01:39.388 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/check_and_install_getgauge.py", line 22, in install_getgauge
+20-08-2025 18:01:39.388 [python] [ERROR] check_output([" ".join(install_cmd)], shell=True)
+20-08-2025 18:01:39.388 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 466, in check_output
+20-08-2025 18:01:39.388 [python] [ERROR] return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+20-08-2025 18:01:39.388 [python] [ERROR] ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+20-08-2025 18:01:39.388 [python] [ERROR] File "/usr/lib/python3.12/subprocess.py", line 571, in run
+20-08-2025 18:01:39.388 [python] [ERROR] raise CalledProcessError(retcode, process.args,
+20-08-2025 18:01:39.388 [python] [ERROR] subprocess.CalledProcessError: Command '['/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/bin/python -m pip install getgauge==0.4.11']' returned non-zero exit status 1.
+20-08-2025 18:01:39.394 [Gauge] [ERROR] Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:01:39.394 [Gauge] [CRITICAL] Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:02:06.613 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 18:02:06.613 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 18:02:06.613 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 18:02:06.613 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 18:02:07.033 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 18:02:07.033 [Gauge] [DEBUG] Parsing started.
+20-08-2025 18:02:07.033 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 18:02:07.033 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 18:02:07.033 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 18:02:07.034 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 18:02:07.034 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 18:02:07.118 [python] [ERROR] Traceback (most recent call last):
+20-08-2025 18:02:07.118 [python] [ERROR] File "/home/slowpoke/.gauge/plugins/python/0.4.11/start.py", line 9, in <module>
+20-08-2025 18:02:07.118 [python] [ERROR] import grpc
+20-08-2025 18:02:07.118 [python] [ERROR] ModuleNotFoundError: No module named 'grpc'
+20-08-2025 18:02:07.121 [Gauge] [ERROR] Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 18:02:07.121 [Gauge] [CRITICAL] Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+20-08-2025 19:02:36.752 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 19:02:36.752 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 19:02:36.752 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 19:02:36.752 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:06:12.010 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 19:06:12.011 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 19:06:12.011 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 19:06:12.011 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:06:44.779 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 19:06:44.779 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 19:06:44.779 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 19:06:44.779 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:06:45.042 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 19:06:45.042 [Gauge] [DEBUG] Parsing started.
+20-08-2025 19:06:45.043 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 19:06:45.043 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 19:06:45.043 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 19:06:45.043 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 19:06:45.043 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 19:06:45.717 [Gauge] [DEBUG] Checking updates...
+20-08-2025 19:06:45.717 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:06:45.757 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:06:45.797 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:06:45.894 [python] [INFO] Python: 3.12.3
+20-08-2025 19:06:45.894 [python] [DEBUG] Loading step implementations from /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/step_impl dirs.
+20-08-2025 19:06:45.914 [python] [DEBUG] Starting grpc server..
+20-08-2025 19:06:45.916 [Gauge] [DEBUG] Attempting to connect to grpc server at port: 43087
+20-08-2025 19:06:45.916 [Gauge] [DEBUG] Successfully made the connection with runner with port: 43087
+20-08-2025 19:06:45.916 [Gauge] [DEBUG] Validation started.
+20-08-2025 19:06:45.921 [Gauge] [DEBUG] Validation completed.
+20-08-2025 19:06:45.921 [Gauge] [DEBUG] Run started
+20-08-2025 19:06:45.921 [Gauge] [WARNING] Unable to start plugin python. File /home/slowpoke/.gauge/plugins/python/0.4.11/plugin.json doesn't exist.. To install, run `gauge install python`.
+20-08-2025 19:06:45.921 [Gauge] [DEBUG] Initialising suite data store.
+20-08-2025 19:06:45.951 [Gauge] [INFO] # Спецификация API для Менеджера Задач
+20-08-2025 19:06:45.952 [Gauge] [INFO] ## Сценарий: Полный жизненный цикл задачи
+20-08-2025 19:06:45.953 [Gauge] [DEBUG] * Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:06:45.960 [python] [ERROR] panic: BadMatch {NiceName: Match, Sequence: 1, BadValue: 1297, MinorOpcode: 0, MajorOpcode: 73}
+20-08-2025 19:06:45.960 [python] [ERROR] goroutine 1 [running]:
+20-08-2025 19:06:45.960 [python] [ERROR] main.main()
+20-08-2025 19:06:45.960 [python] [ERROR] 	/home/runner/work/gauge_screenshot/gauge_screenshot/main.go:44 +0x167
+20-08-2025 19:06:45.963 [Gauge] [ERROR] Failed Step: Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:06:45.963 [Gauge] [ERROR] Error Message: Не удалось подключиться к приложению по адресу http://127.0.0.1:8000. Убедитесь, что оно запущено. Ошибка: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50fcd5da60>: Failed to establish a new connection: [Errno 111] Connection refused'))
+20-08-2025 19:06:45.963 [Gauge] [ERROR] Specification: specs/task_api.spec:7
+20-08-2025 19:06:45.963 [Gauge] [ERROR] Stacktrace: 
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 494, in request
+    self.endheaders()
+  File "/usr/lib/python3.12/http/client.py", line 1331, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1091, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1035, in send
+    self.connect()
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 325, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x7e50fcd5da60>: Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50fcd5da60>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/step_impl/test_task_api.py", line 20, in set_base_url
+    response = requests.get(f"{base_url}/docs")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50fcd5da60>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/getgauge/executor.py", line 35, in execute_method
+    step.impl(*params)
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/step_impl/test_task_api.py", line 24, in set_base_url
+    raise ConnectionError(f"Не удалось подключиться к приложению по адресу {base_url}. Убедитесь, что оно запущено. Ошибка: {e}")
+ConnectionError: Не удалось подключиться к приложению по адресу http://127.0.0.1:8000. Убедитесь, что оно запущено. Ошибка: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50fcd5da60>: Failed to establish a new connection: [Errno 111] Connection refused'))
+20-08-2025 19:06:45.963 [Gauge] [INFO] ## Сценарий: Обработка ошибок
+20-08-2025 19:06:45.963 [Gauge] [DEBUG] * Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:06:45.968 [python] [ERROR] panic: BadMatch {NiceName: Match, Sequence: 1, BadValue: 1297, MinorOpcode: 0, MajorOpcode: 73}
+20-08-2025 19:06:45.968 [python] [ERROR] goroutine 1 [running]:
+20-08-2025 19:06:45.968 [python] [ERROR] main.main
+20-08-2025 19:06:45.968 [python] [ERROR] ()
+20-08-2025 19:06:45.968 [python] [ERROR] 	/home/runner/work/gauge_screenshot/gauge_screenshot/main.go:44 +0x167
+20-08-2025 19:06:45.970 [Gauge] [ERROR] Failed Step: Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:06:45.970 [Gauge] [ERROR] Error Message: Не удалось подключиться к приложению по адресу http://127.0.0.1:8000. Убедитесь, что оно запущено. Ошибка: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50f8087ef0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+20-08-2025 19:06:45.970 [Gauge] [ERROR] Specification: specs/task_api.spec:18
+20-08-2025 19:06:45.970 [Gauge] [ERROR] Stacktrace: 
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 494, in request
+    self.endheaders()
+  File "/usr/lib/python3.12/http/client.py", line 1331, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1091, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1035, in send
+    self.connect()
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 325, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x7e50f8087ef0>: Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50f8087ef0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/step_impl/test_task_api.py", line 20, in set_base_url
+    response = requests.get(f"{base_url}/docs")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50f8087ef0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/venv/lib/python3.12/site-packages/getgauge/executor.py", line 35, in execute_method
+    step.impl(*params)
+  File "/home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/step_impl/test_task_api.py", line 24, in set_base_url
+    raise ConnectionError(f"Не удалось подключиться к приложению по адресу {base_url}. Убедитесь, что оно запущено. Ошибка: {e}")
+ConnectionError: Не удалось подключиться к приложению по адресу http://127.0.0.1:8000. Убедитесь, что оно запущено. Ошибка: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /docs (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7e50f8087ef0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+20-08-2025 19:06:45.971 [python] [DEBUG] KillProcessrequest received
+20-08-2025 19:06:45.971 [Gauge] [INFO] Specifications:	1 executed	0 passed	1 failed	0 skipped
+20-08-2025 19:06:45.971 [Gauge] [INFO] Scenarios:	2 executed	0 passed	2 failed	0 skipped
+20-08-2025 19:06:45.971 [Gauge] [INFO] 
+Total time taken: 49ms
+20-08-2025 19:07:07.020 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 19:07:07.020 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 19:07:07.020 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 19:07:07.020 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:07:07.336 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 19:07:07.336 [Gauge] [DEBUG] Parsing started.
+20-08-2025 19:07:07.336 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 19:07:07.338 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 19:07:07.338 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 19:07:07.338 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 19:07:07.338 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 19:07:07.494 [python] [INFO] Python: 3.12.3
+20-08-2025 19:07:07.494 [python] [DEBUG] Loading step implementations from /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/step_impl dirs.
+20-08-2025 19:07:07.513 [python] [DEBUG] Starting grpc server..
+20-08-2025 19:07:07.516 [Gauge] [DEBUG] Attempting to connect to grpc server at port: 34263
+20-08-2025 19:07:07.516 [Gauge] [DEBUG] Successfully made the connection with runner with port: 34263
+20-08-2025 19:07:07.516 [Gauge] [DEBUG] Validation started.
+20-08-2025 19:07:07.521 [Gauge] [DEBUG] Validation completed.
+20-08-2025 19:07:07.521 [Gauge] [DEBUG] Run started
+20-08-2025 19:07:07.521 [Gauge] [WARNING] Unable to start plugin python. File /home/slowpoke/.gauge/plugins/python/0.4.11/plugin.json doesn't exist.. To install, run `gauge install python`.
+20-08-2025 19:07:07.521 [Gauge] [DEBUG] Initialising suite data store.
+20-08-2025 19:07:07.553 [Gauge] [INFO] # Спецификация API для Менеджера Задач
+20-08-2025 19:07:07.554 [Gauge] [INFO] ## Сценарий: Полный жизненный цикл задачи
+20-08-2025 19:07:07.555 [Gauge] [DEBUG] * Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:07:07.557 [python] [INFO] Приложение успешно запущено.
+20-08-2025 19:07:07.557 [Gauge] [DEBUG] * Создать задачу с названием "Моя первая задача" и описанием "Детальное описание"
+20-08-2025 19:07:07.563 [Gauge] [DEBUG] * Проверить, что задача была создана успешно и её статус "создано"
+20-08-2025 19:07:07.563 [python] [INFO] Задача 6397503f-2527-498d-a203-4b6c04349662 успешно создана со статусом 'создано'.
+20-08-2025 19:07:07.563 [Gauge] [DEBUG] * Получить список всех задач и убедиться, что в нем есть "Моя первая задача"
+20-08-2025 19:07:07.565 [python] [INFO] Задача 'Моя первая задача' найдена в общем списке.
+20-08-2025 19:07:07.565 [Gauge] [DEBUG] * Обновить задачу, установив статус "в работе"
+20-08-2025 19:07:07.568 [Gauge] [DEBUG] * Проверить, что статус задачи изменился на "в работе"
+20-08-2025 19:07:07.568 [python] [INFO] Статус задачи успешно обновлен на 'в работе'.
+20-08-2025 19:07:07.568 [Gauge] [DEBUG] * Удалить созданную задачу
+20-08-2025 19:07:07.570 [python] [INFO] Задача 6397503f-2527-498d-a203-4b6c04349662 успешно удалена.
+20-08-2025 19:07:07.571 [Gauge] [DEBUG] * Убедиться, что задача была удалена
+
+20-08-2025 19:07:07.572 [python] [INFO] Задача 6397503f-2527-498d-a203-4b6c04349662 действительно удалена.
+20-08-2025 19:07:07.573 [Gauge] [INFO] ## Сценарий: Обработка ошибок
+20-08-2025 19:07:07.573 [Gauge] [DEBUG] * Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:07:07.574 [python] [INFO] Приложение успешно запущено.
+20-08-2025 19:07:07.575 [Gauge] [DEBUG] * Попытаться получить задачу с несуществующим UUID "123e4567-e89b-12d3-a456-426614174000"
+20-08-2025 19:07:07.576 [Gauge] [DEBUG] * Проверить, что сервер вернул ошибку "404"
+20-08-2025 19:07:07.576 [python] [INFO] Сервер корректно вернул ошибку 404.
+20-08-2025 19:07:07.577 [python] [DEBUG] KillProcessrequest received
+20-08-2025 19:07:07.577 [Gauge] [INFO] Specifications:	1 executed	1 passed	0 failed	0 skipped
+20-08-2025 19:07:07.577 [Gauge] [INFO] Scenarios:	2 executed	2 passed	0 failed	0 skipped
+20-08-2025 19:07:07.577 [Gauge] [INFO] 
+Total time taken: 56ms
+20-08-2025 19:49:54.166 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 19:49:54.166 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 19:49:54.166 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 19:49:54.167 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:50:08.945 [Gauge] [DEBUG] Created gauge_screenshots_dir at /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/.gauge/screenshots
+20-08-2025 19:50:08.945 [Gauge] [INFO] Compatible version of plugin python not found. Installing plugin python...
+20-08-2025 19:50:08.945 [Gauge] [DEBUG] Gathering metadata for python
+20-08-2025 19:50:08.946 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=linux&a=amd64
+20-08-2025 19:50:09.376 [Gauge] [DEBUG] Plugin python 0.4.11 is already installed.
+20-08-2025 19:50:09.377 [Gauge] [DEBUG] Parsing started.
+20-08-2025 19:50:09.377 [Gauge] [DEBUG] Started concepts parsing.
+20-08-2025 19:50:09.377 [Gauge] [DEBUG] 0 concepts parsing completed.
+20-08-2025 19:50:09.377 [Gauge] [DEBUG] Started specifications parsing.
+20-08-2025 19:50:09.377 [Gauge] [DEBUG] 1 specifications parsing completed.
+20-08-2025 19:50:09.377 [Gauge] [DEBUG] Parsing completed.
+20-08-2025 19:50:09.551 [python] [INFO] Python: 3.12.3
+20-08-2025 19:50:09.551 [python] [DEBUG] Loading step implementations from /home/slowpoke/CascadeProjects/task_manager_fastapi_gauge/tests/step_impl dirs.
+20-08-2025 19:50:09.571 [python] [DEBUG] Starting grpc server..
+20-08-2025 19:50:09.573 [Gauge] [DEBUG] Attempting to connect to grpc server at port: 46143
+20-08-2025 19:50:09.573 [Gauge] [DEBUG] Successfully made the connection with runner with port: 46143
+20-08-2025 19:50:09.573 [Gauge] [DEBUG] Validation started.
+20-08-2025 19:50:09.577 [Gauge] [DEBUG] Validation completed.
+20-08-2025 19:50:09.577 [Gauge] [DEBUG] Run started
+20-08-2025 19:50:09.577 [Gauge] [WARNING] Unable to start plugin python. File /home/slowpoke/.gauge/plugins/python/0.4.11/plugin.json doesn't exist.. To install, run `gauge install python`.
+20-08-2025 19:50:09.577 [Gauge] [DEBUG] Initialising suite data store.
+20-08-2025 19:50:09.607 [Gauge] [INFO] # Спецификация API для Менеджера Задач
+20-08-2025 19:50:09.609 [Gauge] [INFO] ## Сценарий: Полный жизненный цикл задачи
+20-08-2025 19:50:09.610 [Gauge] [DEBUG] * Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:50:09.613 [python] [INFO] Приложение успешно запущено.
+20-08-2025 19:50:09.614 [Gauge] [DEBUG] * Создать задачу с названием "Моя первая задача" и описанием "Детальное описание"
+20-08-2025 19:50:09.625 [Gauge] [DEBUG] * Проверить, что задача была создана успешно и её статус "создано"
+20-08-2025 19:50:09.626 [python] [INFO] Задача c37d5bad-3d15-4583-8354-ae6543a62ba6 успешно создана со статусом 'создано'.
+20-08-2025 19:50:09.626 [Gauge] [DEBUG] * Получить список всех задач и убедиться, что в нем есть "Моя первая задача"
+20-08-2025 19:50:09.629 [python] [INFO] Задача 'Моя первая задача' найдена в общем списке.
+20-08-2025 19:50:09.630 [Gauge] [DEBUG] * Обновить задачу, установив статус "в работе"
+20-08-2025 19:50:09.638 [Gauge] [DEBUG] * Проверить, что статус задачи изменился на "в работе"
+20-08-2025 19:50:09.639 [python] [INFO] Статус задачи успешно обновлен на 'в работе'.
+20-08-2025 19:50:09.639 [Gauge] [DEBUG] * Удалить созданную задачу
+20-08-2025 19:50:09.645 [python] [INFO] Задача c37d5bad-3d15-4583-8354-ae6543a62ba6 успешно удалена.
+20-08-2025 19:50:09.645 [Gauge] [DEBUG] * Убедиться, что задача была удалена
+
+20-08-2025 19:50:09.648 [python] [INFO] Задача c37d5bad-3d15-4583-8354-ae6543a62ba6 действительно удалена.
+20-08-2025 19:50:09.649 [Gauge] [INFO] ## Сценарий: Обработка ошибок
+20-08-2025 19:50:09.649 [Gauge] [DEBUG] * Приложение запущено и доступно по адресу "http://127.0.0.1:8000"
+20-08-2025 19:50:09.651 [python] [INFO] Приложение успешно запущено.
+20-08-2025 19:50:09.651 [Gauge] [DEBUG] * Попытаться получить задачу с несуществующим UUID "123e4567-e89b-12d3-a456-426614174000"
+20-08-2025 19:50:09.654 [Gauge] [DEBUG] * Проверить, что сервер вернул ошибку "404"
+20-08-2025 19:50:09.654 [python] [INFO] Сервер корректно вернул ошибку 404.
+20-08-2025 19:50:09.656 [python] [DEBUG] KillProcessrequest received
+20-08-2025 19:50:09.656 [Gauge] [INFO] Specifications:	1 executed	1 passed	0 failed	0 skipped
+20-08-2025 19:50:09.656 [Gauge] [INFO] Scenarios:	2 executed	2 passed	0 failed	0 skipped
+20-08-2025 19:50:09.656 [Gauge] [INFO] 
+Total time taken: 78ms

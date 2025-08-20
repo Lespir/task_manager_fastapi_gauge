@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+requests
+getgauge==0.4.11
+grpcio
+
+# PostgreSQL and SQLAlchemy
+sqlalchemy
+psycopg2-binary
+pydantic-settings
+
